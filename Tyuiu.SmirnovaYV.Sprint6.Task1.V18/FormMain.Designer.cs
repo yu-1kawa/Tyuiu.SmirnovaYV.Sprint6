@@ -177,7 +177,7 @@
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт6|Таск1|Вариант18|Смирнова Ю.В.";
-            Load += this.FormMain_Load;
+            
             groupBoxCondition_SYV.ResumeLayout(false);
             groupBoxCondition_SYV.PerformLayout();
             groupBoxOutput_SYV.ResumeLayout(false);
