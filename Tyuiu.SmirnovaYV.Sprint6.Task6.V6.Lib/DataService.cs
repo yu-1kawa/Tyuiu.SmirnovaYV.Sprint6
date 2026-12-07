@@ -23,7 +23,7 @@ namespace Tyuiu.SmirnovaYV.Sprint6.Task6.V6.Lib
                     
                 }
             }
-            return resStr;
+            return resStr.Trim();
         }
     }
 }
