@@ -17,7 +17,7 @@ namespace Tyuiu.SmirnovaYV.Sprint6.Task6.V6.Test
             };
             File.WriteAllLines(tempFilePath, testLines);
             string result = ds.CollectTextFromFile(tempFilePath);
-            string waitResult = "Brave boys bath bat bug ";
+            string waitResult = "boys bath bat bug ";
             Assert.AreEqual(waitResult, result);
             File.Delete(tempFilePath);
         }

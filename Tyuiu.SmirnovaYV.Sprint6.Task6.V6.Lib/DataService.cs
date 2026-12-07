@@ -15,7 +15,7 @@ namespace Tyuiu.SmirnovaYV.Sprint6.Task6.V6.Lib
                     string[]words=line.Split(new char[]{' ',',','.','!','?',';',':'},StringSplitOptions.RemoveEmptyEntries);
                     foreach(string word in words)
                     {
-                        if (word.Contains("b",StringComparison.OrdinalIgnoreCase))
+                        if (word.Contains("b"))
                         {
                             resStr = resStr + word + " ";
                         }
